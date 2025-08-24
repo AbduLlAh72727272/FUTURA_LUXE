@@ -1,0 +1,1 @@
+export default function Page(){return (<div className='container mx-auto px-6 md:px-10 py-12'><h1 className='text-3xl font-semibold'>Privacy Policy</h1><p className='mt-4 text-platinum/80'>We respect your privacy. This demo does not collect personal data; a production site would outline data usage, retention, and rights.</p></div>)}

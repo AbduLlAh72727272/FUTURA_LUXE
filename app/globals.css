@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body { @apply bg-obsidian text-platinum; }
+
+.holo-card {
+  @apply backdrop-blur-xl border border-white/10 rounded-2xl shadow-glow;
+  background-image: theme('backgroundImage.holo');
+  background-color: rgba(255,255,255,.02);
+}
+
+.metal-divider {
+  background: linear-gradient(90deg, transparent, rgba(229,228,226,0.35), transparent);
+  height: 1px; width: 100%;
+}

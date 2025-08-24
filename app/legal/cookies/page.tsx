@@ -1,0 +1,1 @@
+export default function Page(){return (<div className='container mx-auto px-6 md:px-10 py-12'><h1 className='text-3xl font-semibold'>Cookie Policy</h1><p className='mt-4 text-platinum/80'>We use cookies to enhance experience. Configure consent preferences in the banner (demo).</p></div>)}

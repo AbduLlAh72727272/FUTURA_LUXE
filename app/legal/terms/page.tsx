@@ -1,0 +1,1 @@
+export default function Page(){return (<div className='container mx-auto px-6 md:px-10 py-12'><h1 className='text-3xl font-semibold'>Terms of Service</h1><p className='mt-4 text-platinum/80'>Use of this demo is provided as-is. In production, include purchase terms, warranties, and liability limitations.</p></div>)}
